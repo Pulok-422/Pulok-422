@@ -39,7 +39,7 @@ class Pulok:
 
 ---
 
-## 🚀 Things I've Built
+## 🚀 Things I've Built:
 
 <table>
 <tr>
